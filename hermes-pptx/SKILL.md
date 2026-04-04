@@ -84,6 +84,7 @@ Before touching any code:
 | **Charcoal Minimal** | `36454F` | `F2F2F2` | `212121` |
 | **Teal Trust** | `028090` | `00A896` | `02C39A` |
 | **Berry & Cream** | `6D2E46` | `A26769` | `ECE2D0` |
+| **Sage Calm** | `84B59F` | `69A297` | `50808E` |
 | **Cherry Bold** | `990011` | `FCF6F5` | `2F3C7E` |
 
 **Design principles:**

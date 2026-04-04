@@ -217,7 +217,10 @@ s1.addText("92%", {
   x: 1, y: 0.8, w: 8, h: 2.5,
   fontSize: 96, bold: true, color: "FFFFFF", align: "center", fontFace: "Georgia"
 });
-s1.addText("of healthcare executives say AI will be\nessential to their operations by 2027", {
+s1.addText([
+  { text: "of healthcare executives say AI will be", options: { breakLine: true } },
+  { text: "essential to their operations by 2027" }
+], {
   x: 1, y: 3, w: 8, h: 1.2,
   fontSize: 20, color: P.secondary, align: "center", fontFace: "Calibri"
 });
